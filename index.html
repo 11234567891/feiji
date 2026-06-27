@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>飞机大战</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>飞机大战（示例）</h1>
+    <div class="controls">
+      <button id="startBtn"><img src="images/start.svg" alt="start"/> 开始</button>
+      <button id="pauseBtn"><img src="images/pause.svg" alt="pause"/> 暂停</button>
+      <span id="score">得分: 0</span>
+    </div>
+    <canvas id="gameCanvas" width="480" height="640"></canvas>
+    <p class="hint">← → 移动, 空格 发射</p>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
